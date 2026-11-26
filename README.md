@@ -2,7 +2,7 @@
 
 Commit streak cards for your GitHub profile, drawn as little cityscapes and rebuilt every day by GitHub Actions.
 
-<img src="./assets/streak.svg" alt="Commit streak card" width="100%" />
+<img src="./assets/streak-noir.svg" alt="Commit streak card" width="100%" />
 
 - **Current streak, longest streak and yearly total**, private contributions included.
 - **A skyline of your year**: one building per week, height = commits that week. Weeks of the current streak glow.

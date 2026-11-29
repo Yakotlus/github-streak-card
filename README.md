@@ -1,38 +1,26 @@
-# 🌴 GitHub Streak Card
+# 🐱 GitHub Streak Card
 
-Commit streak cards for your GitHub profile, drawn as little cityscapes and rebuilt every day by GitHub Actions.
+A commit streak banner for your GitHub profile: a painted sunset waterfront with GitHub graffiti, a cat on the wall, and your streaks in a graffiti font. Rebuilt every hour by GitHub Actions.
 
 <img src="./assets/streak-noir.svg" alt="Commit streak card" width="100%" />
 
-- **Current streak, longest streak and yearly total**, private contributions included.
-- **A skyline of your year**: one building per week, height = commits that week. Weeks of the current streak glow.
-- **Three themes**, all generated on every run.
+- **Current and longest streak with their dates**, private contributions included.
+- **Live text, fixed art**: the scene and the graffiti fonts live in `assets/graffiti-template.svg`; each run fills in your numbers.
+- **Sized for the profile**: 846×221, the height of the avatar column on desktop.
 - **Zero dependencies**: two small Node scripts and the GitHub GraphQL API.
 - **Self-hosted**: the SVG lives in your repo, so no third-party card service can go down or rate-limit you.
-
-## Themes
-
-| Theme | Preview |
-| --- | --- |
-| `sunset`: neon synthwave sunset, palms, laser grid | <img src="./assets/streak-sunset.svg" width="420" alt="sunset theme" /> |
-| `noir`: foggy occult noir, teal-lit art-deco towers, hanging charms, street lamp, candles, ghostly pigeons | <img src="./assets/streak-noir.svg" width="420" alt="noir theme" /> |
-| `americana`: golden hour over the hills, radio tower, tall palms, open road | <img src="./assets/streak-americana.svg" width="420" alt="americana theme" /> |
-
-Every run writes all of them to `assets/streak-<theme>.svg`. `assets/streak.svg` is the default theme, set with the `STREAK_THEME` variable (`sunset` if unset).
 
 ## Use it on your profile
 
 1. **Fork** this repository (or use it as a template).
 2. **Create a token**: Settings → Developer settings → Personal access tokens → *Tokens (classic)*, scopes `repo` and `read:user`. The `repo` scope lets the card count your private contributions; skip it if you only want public ones.
 3. **Add the token** to your fork: Settings → Secrets and variables → Actions → New repository secret, name `PROFILE_STATS_TOKEN`.
-4. **Run the workflow** once: Actions → *Update streak card* → Run workflow. After that it runs daily at 06:00 UTC.
+4. **Run the workflow** once: Actions → *Update streak card* → Run workflow. After that it runs every hour.
 5. **Embed the card** in your profile README (`<username>/<username>`):
 
    ```html
-   <img src="https://raw.githubusercontent.com/<username>/github-streak-card/main/assets/streak-noir.svg" alt="Commit streak" width="100%" />
+   <img src="https://raw.githubusercontent.com/<username>/github-streak-card/main/assets/streak.svg" alt="Commit streak" width="100%" />
    ```
-
-   Swap `streak-noir.svg` for any theme, or use `streak.svg` for the default one.
 
 ## Run locally
 
@@ -55,12 +43,12 @@ GitHub shows which achievements you have, but not how far you are from the next 
 <!-- ACHIEVEMENTS:START -->
 | Achievement | Level | Progress to next level |
 | --- | --- | --- |
-| 🦈 Pull Shark | x3 🥈 | `▓▓░░░░░░░░░░` 130 / 1024 merged PRs |
+| 🦈 Pull Shark | x3 🥈 | `▓▓░░░░░░░░░░` 154 / 1024 merged PRs |
 | 🧠 Galaxy Brain | x3 🥈 | `▓▓▓▓▓▓░░░░░░` 16 / 32 accepted answers |
-| ⭐ Starstruck | — | `▓▓░░░░░░░░░░` 2 / 16 stars on top repo |
+| ⭐ Starstruck | — | `▓▓░░░░░░░░░░` 3 / 16 stars on top repo |
 | ❤️ Public Sponsor | Default | `▓▓▓▓▓▓▓▓▓▓▓▓` 1 sponsorships · max level |
 
-<sub>Updated automatically via the GitHub GraphQL API · 2026-11-26</sub>
+<sub>Updated automatically via the GitHub GraphQL API · 2026-11-29</sub>
 <!-- ACHIEVEMENTS:END -->
 
 ## License
